@@ -13,3 +13,12 @@
 - [ ] Report any checks not completed, including Word-specific rendering differences.
 
 Regression cases: heading 4 with children 1 and 2; third-level child 1 of section 2; long headings with two-digit counters; page border on cover and all sections; captions wrapping across lines; table spanning pages; mixed Persian and English footnote. Add new headings and captions on a disposable copy and refresh fields to test future editability.
+
+## Mandatory regression checks before release
+- [ ] Every requested section reconciled with its approved revision, including tables, equations, figures and citations.
+- [ ] Level-3 numbering inside border; compare asymmetrical labels and two-digit labels in body and refreshed TOC.
+- [ ] No broken glyphs, split model names, reversed mixed-script labels or corrupted matrix symbols.
+- [ ] SVG assets actually embedded, fallback renders, outlined glyphs visually correct, source retained.
+- [ ] Each additional reference supports a specific claim and has verified bibliographic metadata; no arbitrary citation quota.
+- [ ] Handbook edition and exact rules recorded; unresolved discrepancies listed.
+- [ ] Final package validated after last edit, with missing fonts and unavailable Word rendering explicitly reported.
