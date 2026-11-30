@@ -29,3 +29,6 @@ Do not upload private documents, personal identifiers, university-specific brand
 
 ## Deliverables
 Editable DOCX; optional PDF only if requested; change summary and validation limitations. See `examples/usage.md` for example requests.
+
+## Institutional profile and revision contract
+Read the exact university handbook and approved sample before assigning institution-specific values. Record edition, page, rule and conflicts separately; the handbook overrides generic defaults. Reconcile every approved section, equation, table, figure and citation. Identify inaccessible revisions explicitly. Invoke academic-diagram-designer, citation-integrity-auditor and universal-output-quality-auditor for final acceptance. Never label a document fully validated if critical checks fail.
