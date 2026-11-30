@@ -5,7 +5,7 @@ license: MIT
 compatibility: Requires a DOCX-capable editing environment for file changes; a rendering engine and installed fonts are recommended for visual verification. Internet or scholarly source access is needed for external citation verification.
 metadata:
   author: MDVR9980
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Persian Academic Word
@@ -32,3 +32,5 @@ Editable DOCX; optional PDF only if requested; change summary and validation lim
 
 ## Institutional profile and revision contract
 Read the exact university handbook and approved sample before assigning institution-specific values. Record edition, page, rule and conflicts separately; the handbook overrides generic defaults. Reconcile every approved section, equation, table, figure and citation. Identify inaccessible revisions explicitly. Invoke academic-diagram-designer, citation-integrity-auditor and universal-output-quality-auditor for final acceptance. Never label a document fully validated if critical checks fail.
+
+For Malek Ashtar University thesis work, consult `references/malek-ashtar-profile.md` and confirm handbook applicability.
