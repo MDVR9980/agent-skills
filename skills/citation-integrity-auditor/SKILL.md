@@ -35,3 +35,6 @@ Citation audit with correction evidence. Include assumptions, evidence, limitati
 
 ## Maturity
 Draft instruction-based workflow. Acceptance scenarios are proposed, not executed.
+
+## Literature expansion protocol
+Search relevant foundational and recent peer-reviewed work using topic-specific queries, DOI registries and publisher records. Verify authors, title, year, venue and DOI against primary metadata; distinguish online-first and issue dates. Deduplicate DOI and normalized titles. Maintain a claim-to-source matrix and distinguish metadata verification from full-text verification. Add references only when used in the text and scientifically relevant; report unresolved candidates separately. Do not fabricate citations, inflate counts, or claim novelty from incomplete literature searches.
