@@ -36,3 +36,6 @@ SVG with outlined text and editable source. Include assumptions, evidence, limit
 
 ## Maturity
 Draft instruction-based workflow. Acceptance scenarios are proposed, not executed.
+
+## Persian SVG and Word delivery
+Inventory all approved figures and intended insertion points. Distinguish publication figures from educational mockups. Use B Nazanin and Times New Roman only when installed and verified, shape RTL text before converting glyphs to paths, and preserve an editable source version. Validate Persian joining, mixed-script order, numeric labels, viewBox, clipping and print readability. Embed actual SVG in DOCX with PNG fallback where supported; check media relationships and rendered placement. Never publish font binaries. Label conceptual or illustrative data explicitly and never invent empirical results.
