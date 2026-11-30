@@ -4,7 +4,8 @@
     "category": "Academic research",
     "description": "Persian academic DOCX editing",
     "workflow": [
-      "Preserve native Word structures and RTL typography"
+      "Preserve native Word structures and RTL typography",
+      "Apply institutional profile and verify native RTL Word numbering"
     ],
     "deliverable": "Editable DOCX and QA report",
     "path": "skills/persian-academic-word/SKILL.md",
@@ -18,7 +19,8 @@
       "Map nodes and edges",
       "choose vector layout",
       "shape Persian text using installed fonts",
-      "verify glyphs and bounds"
+      "verify glyphs and bounds",
+      "Embed outlined SVG with fallback and verify placement"
     ],
     "deliverable": "SVG with outlined text and editable source",
     "path": "skills/academic-diagram-designer/SKILL.md",
@@ -71,7 +73,8 @@
     "workflow": [
       "Resolve DOI and publisher metadata",
       "match citations to claims",
-      "distinguish missing evidence from false records"
+      "distinguish missing evidence from false records",
+      "Verify claim-to-source matrix and recent literature"
     ],
     "deliverable": "Citation audit with correction evidence",
     "path": "skills/citation-integrity-auditor/SKILL.md",
@@ -1290,7 +1293,8 @@
     "workflow": [
       "Inspect actual deliverables against requirements",
       "run relevant checks",
-      "record evidence and unresolved defects"
+      "record evidence and unresolved defects",
+      "Check document regression and disclose failed gates"
     ],
     "deliverable": "QA report and corrected artifacts when authorized",
     "path": "skills/universal-output-quality-auditor/SKILL.md",
