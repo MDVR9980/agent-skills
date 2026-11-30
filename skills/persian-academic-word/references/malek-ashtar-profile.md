@@ -1,0 +1,10 @@
+# Malek Ashtar University of Technology — thesis profile
+Source: user-supplied thesis/dissertation handbook, third edition, Spring 1393 (2014). Verify applicability against current departmental instructions before final submission. This profile is not a new official university template.
+- Printed p.17, figure 4-1: right margin 35 mm, left 25 mm, bottom 30 mm; top 30 mm on ordinary pages and 60 mm on chapter-opening pages.
+- Printed pp.17–18, sections 4-4 and 4-5: chapter label in words; section/subsection labels numeric with chapter on the right in visual order; avoid deeper numbered subdivisions. Chapter title B Nazanin 16 bold, descending heading levels B Nazanin 14, 13, 12 bold (handbook notes exception for chapter one); chapter title at upper left, 60 mm from top and 30 mm from left.
+- Printed p.18, section 4-6: Persian body B Nazanin 14 regular, single line spacing; Latin Times New Roman two points smaller than surrounding Persian.
+- Printed p.18, section 4-7: table captions above, figure captions below, centered, B Nazanin 12 regular. Cite borrowed assets in caption and text; place close to first reference.
+- Printed p.18, section 4-8: centered footer page numbers 15 mm from bottom; suppress visible number on chapter-opening pages but count them.
+- Printed pp.9–13: numbered bracket citations and bibliography examples by source type. Verify exact citation rules before renumbering.
+- Printed pp.14–15: appendices after references; optional glossary after appendices; English abstract and approval/title material according to degree and handbook samples.
+Do not copy private examples or branding to the repository. Do not manufacture missing title/approval data. Generic B Titr and page-border defaults must not override the handbook; a page border is not established by the margin illustration. For partial chapter drafts report front matter and chapter-opening exceptions not implemented. Validate actual Word layout and font availability; distinguish verified rules from pending checks.
