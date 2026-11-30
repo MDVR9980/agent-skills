@@ -175,3 +175,6 @@ Run `python scripts/validate_catalog.py` using Python 3. The structural validato
 ## License
 
 MIT; see [LICENSE](LICENSE). Third-party materials are not relicensed. Never publish private manuscripts, credentials or proprietary fonts.
+
+## Persian academic workflow update (2026-11-30)
+Added [Malek Ashtar handbook profile](skills/persian-academic-word/references/malek-ashtar-profile.md), native RTL numbering regression checks, outlined SVG delivery, citation traceability and document acceptance gates. Persian Academic Word instructions v0.2.0; execution validation remains pending.
