@@ -25,3 +25,8 @@ Use a real TOC field for heading levels 1–3, and separate TOC caption fields f
 
 ## Tables, figures, equations
 Keep native tables editable, repeat headers and prevent avoidable split rows. Fit widths to available content area; keep captions with objects. Preserve image aspect ratio and use print-quality raster or vector assets. Persian diagram labels B Nazanin, English Times New Roman where available. Preserve editable equation objects and define symbols. Do not replace equations or pages with screenshots. Add actual native footnotes for first-use English equivalents when useful, avoiding duplicates. Preserve technical identifiers, model names and code.
+
+## Word-specific regression requirements
+Check native w:bidi, w:lvlJc, w:ind and numbering-linked styles jointly; reserve a right-side label area inside the content box, with hanging indentation in the correct direction. Test long level-3 labels and compare the body, navigation pane and refreshed TOC. Inspect actual Microsoft Word rendering when available; LibreOffice is not equivalent evidence. Use separate complex-script font attributes and sizes.
+Use readable Persian words such as پوشش، خارج از محور، نیازمند بررسی and پیشنهادی in evidence matrices when glyph support is uncertain. Keep the legend consistent and never turn unknown evidence into a negative finding. For narrow columns, use landscape sections or shorter defined labels instead of breaking technical terms.
+Use SVG with shaped text converted to paths, embedded in DOCX with a compatible PNG fallback; preserve editable SVG source separately. Validate viewBox, aspect ratio, clipping, Persian joining and numerals. Never claim a particular font was used if unavailable.
