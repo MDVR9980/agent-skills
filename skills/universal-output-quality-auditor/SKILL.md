@@ -35,3 +35,6 @@ QA report and corrected artifacts when authorized. Include assumptions, evidence
 
 ## Maturity
 Draft instruction-based workflow. Acceptance scenarios are proposed, not executed.
+
+## Persian academic DOCX acceptance
+Require a section reconciliation matrix, native Word field and equation checks, bibliography cross-reference audit, embedded SVG inventory and typography/RTL regression tests. Inspect heading labels against page borders and refreshed TOC, table glyphs and mixed-script terms. Distinguish structural inspection, surrogate rendering and actual Microsoft Word verification. Repeat checks after final edits. A critical failure or unavailable mandatory check must be disclosed; do not label the artifact fully validated.
