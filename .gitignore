@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.env
+*.docx
+*.pdf
+__pycache__/
+
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.ttf
+*.otf

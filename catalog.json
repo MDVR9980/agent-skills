@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "persian-academic-word",
+    "category": "Academic research",
+    "description": "Persian academic DOCX editing",
+    "workflow": [
+      "Preserve native Word structures and RTL typography"
+    ],
+    "deliverable": "Editable DOCX and QA report",
+    "path": "skills/persian-academic-word/SKILL.md",
+    "status": "initial-release"
+  },
+  {
+    "id": "academic-diagram-designer",
+    "category": "Academic research",
+    "description": "Publication-ready scientific diagrams",
+    "workflow": [
+      "Map nodes and edges",
+      "choose vector layout",
+      "shape Persian text using installed fonts",
+      "verify glyphs and bounds"
+    ],
+    "deliverable": "SVG with outlined text and editable source",
+    "path": "skills/academic-diagram-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "thesis-supervisor",
+    "category": "Academic research",
+    "description": "Chapter-by-chapter thesis review",
+    "workflow": [
+      "Map claims to objectives",
+      "review methods and consistency",
+      "rank issues by severity and exact location"
+    ],
+    "deliverable": "Annotated review and replacement passages",
+    "path": "skills/thesis-supervisor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "research-proposal-builder",
+    "category": "Academic research",
+    "description": "Research proposal design",
+    "workflow": [
+      "Define problem and evidence gap",
+      "align questions with methods",
+      "assess feasibility, ethics and schedule"
+    ],
+    "deliverable": "Proposal and traceability matrix",
+    "path": "skills/research-proposal-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "systematic-literature-review",
+    "category": "Academic research",
+    "description": "Systematic evidence synthesis",
+    "workflow": [
+      "Define eligibility and search protocol",
+      "deduplicate and screen records",
+      "extract data and assess bias",
+      "record exclusions"
+    ],
+    "deliverable": "Search log, PRISMA counts and synthesis",
+    "path": "skills/systematic-literature-review/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "citation-integrity-auditor",
+    "category": "Academic research",
+    "description": "Bibliographic verification",
+    "workflow": [
+      "Resolve DOI and publisher metadata",
+      "match citations to claims",
+      "distinguish missing evidence from false records"
+    ],
+    "deliverable": "Citation audit with correction evidence",
+    "path": "skills/citation-integrity-auditor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "research-gap-discovery",
+    "category": "Academic research",
+    "description": "Evidence-based research gap identification",
+    "workflow": [
+      "Compare study populations and methods",
+      "map limitations",
+      "seek counterexamples before claiming novelty"
+    ],
+    "deliverable": "Evidence matrix and candidate research questions",
+    "path": "skills/research-gap-discovery/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "scientific-paper-reviewer",
+    "category": "Academic research",
+    "description": "Scientific manuscript peer review",
+    "workflow": [
+      "Assess novelty, methods, statistics and reproducibility",
+      "locate major and minor issues",
+      "distinguish evidence from opinion"
+    ],
+    "deliverable": "Structured review with actionable revisions",
+    "path": "skills/scientific-paper-reviewer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "academic-defense-coach",
+    "category": "Academic research",
+    "description": "Research defense preparation",
+    "workflow": [
+      "Map claims to evidence",
+      "build timed narrative",
+      "simulate skeptical questions and honest answers"
+    ],
+    "deliverable": "Slide outline, speaker notes and question bank",
+    "path": "skills/academic-defense-coach/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "research-methodology-designer",
+    "category": "Academic research",
+    "description": "Research design and validity",
+    "workflow": [
+      "Operationalize constructs",
+      "choose sampling and comparison design",
+      "identify confounding and threats"
+    ],
+    "deliverable": "Methodology protocol and validity matrix",
+    "path": "skills/research-methodology-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "scientific-paper-writer",
+    "category": "Publishing and experiments",
+    "description": "Evidence-based manuscript drafting",
+    "workflow": [
+      "Use IMRaD where appropriate",
+      "map results to real tables",
+      "separate interpretation from evidence"
+    ],
+    "deliverable": "Manuscript and source-to-claim map",
+    "path": "skills/scientific-paper-writer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "journal-matching-assistant",
+    "category": "Publishing and experiments",
+    "description": "Journal suitability assessment",
+    "workflow": [
+      "Verify current scope, indexing, fees and submission rules from official sources",
+      "avoid guaranteed acceptance"
+    ],
+    "deliverable": "Ranked venue shortlist and dated evidence",
+    "path": "skills/journal-matching-assistant/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "peer-review-response-builder",
+    "category": "Publishing and experiments",
+    "description": "Revision and rebuttal drafting",
+    "workflow": [
+      "Number reviewer comments",
+      "map changes to exact manuscript locations",
+      "justify disagreements respectfully"
+    ],
+    "deliverable": "Point-by-point response and revision log",
+    "path": "skills/peer-review-response-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "scientific-figure-designer",
+    "category": "Publishing and experiments",
+    "description": "Data-driven publication figures",
+    "workflow": [
+      "Select encoding and units",
+      "show uncertainty",
+      "check accessibility and publication dimensions"
+    ],
+    "deliverable": "Vector figures and plotting source",
+    "path": "skills/scientific-figure-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "bibliometric-analysis",
+    "category": "Publishing and experiments",
+    "description": "Publication network analysis",
+    "workflow": [
+      "Normalize author and institution identifiers",
+      "deduplicate records",
+      "compute transparent network metrics"
+    ],
+    "deliverable": "Network data, plots and limitations",
+    "path": "skills/bibliometric-analysis/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "meta-analysis-assistant",
+    "category": "Publishing and experiments",
+    "description": "Quantitative evidence synthesis",
+    "workflow": [
+      "Define effect measure",
+      "extract uncertainty",
+      "assess heterogeneity",
+      "choose model and sensitivity analysis"
+    ],
+    "deliverable": "Effect table, forest plot and analysis code",
+    "path": "skills/meta-analysis-assistant/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "experiment-design-engineer",
+    "category": "Publishing and experiments",
+    "description": "Controlled experimental design",
+    "workflow": [
+      "Define factors, levels, response, randomization, blocking and replication",
+      "assess estimability"
+    ],
+    "deliverable": "Run matrix and analysis plan",
+    "path": "skills/experiment-design-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "research-reproducibility-auditor",
+    "category": "Publishing and experiments",
+    "description": "Reproduction of computational research",
+    "workflow": [
+      "Inventory code, data and dependencies",
+      "isolate environment",
+      "rerun and compare tolerances"
+    ],
+    "deliverable": "Reproduction log and discrepancy report",
+    "path": "skills/research-reproducibility-auditor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "scientific-translation-editor",
+    "category": "Publishing and experiments",
+    "description": "Scientific bilingual editing",
+    "workflow": [
+      "Build terminology glossary",
+      "preserve equations, claims and hedging",
+      "check meaning against source"
+    ],
+    "deliverable": "Edited translation and terminology notes",
+    "path": "skills/scientific-translation-editor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "research-paper-to-code",
+    "category": "Publishing and experiments",
+    "description": "Algorithm implementation from papers",
+    "workflow": [
+      "Extract equations and pseudocode",
+      "identify unspecified choices",
+      "implement reference tests and compare reported conditions"
+    ],
+    "deliverable": "Code, assumptions and reproduction report",
+    "path": "skills/research-paper-to-code/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "multi-agent-system-architect",
+    "category": "AI and LLM systems",
+    "description": "Multi-agent architecture design",
+    "workflow": [
+      "Define agents, observations, actions, memory and message contracts",
+      "compare centralized and distributed baselines"
+    ],
+    "deliverable": "Architecture, protocols and evaluation plan",
+    "path": "skills/multi-agent-system-architect/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "agent-orchestration-engineer",
+    "category": "AI and LLM systems",
+    "description": "Agent workflow orchestration",
+    "workflow": [
+      "Model task dependencies, state, routing, retries, budgets and termination",
+      "prevent infinite loops"
+    ],
+    "deliverable": "Workflow specification and integration tests",
+    "path": "skills/agent-orchestration-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "rag-system-architect",
+    "category": "AI and LLM systems",
+    "description": "Retrieval-augmented generation design",
+    "workflow": [
+      "Define corpus, chunking, retrieval, reranking and citations",
+      "test retrieval and answer grounding separately"
+    ],
+    "deliverable": "RAG architecture and evaluation harness",
+    "path": "skills/rag-system-architect/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "graph-rag-engineer",
+    "category": "AI and LLM systems",
+    "description": "Graph-based retrieval design",
+    "workflow": [
+      "Extract entities with provenance",
+      "resolve duplicates",
+      "constrain traversal",
+      "compare against vector retrieval"
+    ],
+    "deliverable": "Graph schema, query workflow and benchmark",
+    "path": "skills/graph-rag-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "local-llm-deployment",
+    "category": "AI and LLM systems",
+    "description": "Local model deployment",
+    "workflow": [
+      "Inspect RAM, VRAM and runtime",
+      "choose quantization",
+      "benchmark latency and context",
+      "pin model versions"
+    ],
+    "deliverable": "Install commands, configuration and measurements",
+    "path": "skills/local-llm-deployment/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "llm-fine-tuning-engineer",
+    "category": "AI and LLM systems",
+    "description": "Model adaptation planning",
+    "workflow": [
+      "Audit dataset licenses and splits",
+      "select LoRA configuration",
+      "track held-out metrics and overfitting"
+    ],
+    "deliverable": "Training configuration and evaluation report",
+    "path": "skills/llm-fine-tuning-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "llm-evaluation-framework",
+    "category": "AI and LLM systems",
+    "description": "LLM quality evaluation",
+    "workflow": [
+      "Define tasks, rubrics and reference answers",
+      "separate reliability, cost and latency",
+      "calibrate judges"
+    ],
+    "deliverable": "Dataset schema, scoring harness and results",
+    "path": "skills/llm-evaluation-framework/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "synthetic-dataset-generator",
+    "category": "AI and LLM systems",
+    "description": "Controlled synthetic data generation",
+    "workflow": [
+      "Specify schema and distributions",
+      "seed generation",
+      "enforce invariants",
+      "test duplicates and split leakage"
+    ],
+    "deliverable": "Dataset, generator and validation report",
+    "path": "skills/synthetic-dataset-generator/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "mcp-server-builder",
+    "category": "AI and LLM systems",
+    "description": "Model Context Protocol tool integration",
+    "workflow": [
+      "Define typed tools and permissions",
+      "validate arguments",
+      "test protocol errors and least privilege"
+    ],
+    "deliverable": "Server implementation and tool tests",
+    "path": "skills/mcp-server-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "agent-memory-architect",
+    "category": "AI and LLM systems",
+    "description": "Agent memory design",
+    "workflow": [
+      "Separate episodic, semantic and working memory",
+      "define retrieval, retention, provenance and deletion"
+    ],
+    "deliverable": "Memory schema and retrieval evaluation",
+    "path": "skills/agent-memory-architect/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "agent-skill-builder",
+    "category": "Agent engineering",
+    "description": "Reusable Agent Skill authoring",
+    "workflow": [
+      "Define triggers and non-goals",
+      "write focused instructions",
+      "add references and executable checks only when implemented"
+    ],
+    "deliverable": "Skill directory and acceptance cases",
+    "path": "skills/agent-skill-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "automatic-skill-router",
+    "category": "Agent engineering",
+    "description": "Skill selection and composition",
+    "workflow": [
+      "Match task requirements to descriptions",
+      "resolve prerequisites and conflicting instructions",
+      "stop on missing capability"
+    ],
+    "deliverable": "Routing policy and selection tests",
+    "path": "skills/automatic-skill-router/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "agent-benchmark-designer",
+    "category": "Agent engineering",
+    "description": "Agent task benchmark design",
+    "workflow": [
+      "Define realistic tasks, success predicates, budgets, isolation and holdouts",
+      "track failures"
+    ],
+    "deliverable": "Benchmark fixtures and scoring protocol",
+    "path": "skills/agent-benchmark-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "agent-security-auditor",
+    "category": "Agent engineering",
+    "description": "Defensive agent security review",
+    "workflow": [
+      "Map trust boundaries",
+      "test benign injection fixtures",
+      "verify permissions and output handling in authorized environments"
+    ],
+    "deliverable": "Threat model and remediation plan",
+    "path": "skills/agent-security-auditor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "multi-agent-simulation-builder",
+    "category": "Agent engineering",
+    "description": "Agent-based simulation implementation",
+    "workflow": [
+      "Define environment state, scheduling, events and seeded randomness",
+      "verify invariants and baselines"
+    ],
+    "deliverable": "Simulator and experiment configuration",
+    "path": "skills/multi-agent-simulation-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "prompt-optimization-engineer",
+    "category": "Agent engineering",
+    "description": "Evidence-driven prompt optimization",
+    "workflow": [
+      "Freeze evaluation split",
+      "compare prompt variants",
+      "record token budgets and failure categories"
+    ],
+    "deliverable": "Versioned prompts and held-out comparison",
+    "path": "skills/prompt-optimization-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "llm-cost-optimizer",
+    "category": "Agent engineering",
+    "description": "Inference cost and latency optimization",
+    "workflow": [
+      "Measure workload and current pricing",
+      "compare caching, batching and routing",
+      "preserve quality thresholds"
+    ],
+    "deliverable": "Cost model and optimization report",
+    "path": "skills/llm-cost-optimizer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "llm-observability-engineer",
+    "category": "Agent engineering",
+    "description": "LLM tracing and monitoring",
+    "workflow": [
+      "Define spans, error taxonomy and metrics",
+      "redact secrets",
+      "measure latency and token consumption"
+    ],
+    "deliverable": "Trace schema and monitoring plan",
+    "path": "skills/llm-observability-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "multimodal-agent-builder",
+    "category": "Agent engineering",
+    "description": "Multimodal agent design",
+    "workflow": [
+      "Specify modality adapters and provenance",
+      "test missing or conflicting modalities",
+      "validate outputs"
+    ],
+    "deliverable": "Architecture and multimodal test fixtures",
+    "path": "skills/multimodal-agent-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "human-in-the-loop-designer",
+    "category": "Agent engineering",
+    "description": "Human approval workflow design",
+    "workflow": [
+      "Classify consequential actions",
+      "set approval boundaries, escalation and audit trails",
+      "test rejection and timeout"
+    ],
+    "deliverable": "Approval state machine and scenarios",
+    "path": "skills/human-in-the-loop-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "python-project-auditor",
+    "category": "Software and GitHub",
+    "description": "Python project quality review",
+    "workflow": [
+      "Inspect dependencies, entry points and tests",
+      "reproduce errors",
+      "prioritize concrete defects"
+    ],
+    "deliverable": "Audit report, patches and test evidence",
+    "path": "skills/python-project-auditor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "software-architecture-designer",
+    "category": "Software and GitHub",
+    "description": "Software system design",
+    "workflow": [
+      "Derive requirements and constraints",
+      "compare architectures",
+      "document interfaces and tradeoffs"
+    ],
+    "deliverable": "Architecture decision records and diagrams",
+    "path": "skills/software-architecture-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "automated-test-engineer",
+    "category": "Software and GitHub",
+    "description": "Software test development",
+    "workflow": [
+      "Identify behavior contracts and edge cases",
+      "write isolated unit and integration tests",
+      "run regression suite"
+    ],
+    "deliverable": "Test code and execution report",
+    "path": "skills/automated-test-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "code-refactoring-specialist",
+    "category": "Software and GitHub",
+    "description": "Behavior-preserving refactoring",
+    "workflow": [
+      "Capture baseline tests",
+      "make small changes",
+      "compare outputs and performance",
+      "avoid unrelated edits"
+    ],
+    "deliverable": "Patch and regression evidence",
+    "path": "skills/code-refactoring-specialist/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "github-repository-launcher",
+    "category": "Software and GitHub",
+    "description": "Open-source repository preparation",
+    "workflow": [
+      "Inspect existing tree and license",
+      "create README and contribution guidance",
+      "verify links and protect secrets"
+    ],
+    "deliverable": "Repository-ready files and release checklist",
+    "path": "skills/github-repository-launcher/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "devops-ci-cd-engineer",
+    "category": "Software and GitHub",
+    "description": "Build and deployment automation",
+    "workflow": [
+      "Pin dependencies and actions",
+      "scope permissions",
+      "test build and rollback",
+      "avoid exposing credentials"
+    ],
+    "deliverable": "Pipeline configuration and operational runbook",
+    "path": "skills/devops-ci-cd-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "api-design-validator",
+    "category": "Software and GitHub",
+    "description": "API contract review",
+    "workflow": [
+      "Define request and response schemas",
+      "verify authentication, validation, pagination and errors"
+    ],
+    "deliverable": "OpenAPI contract and contract tests",
+    "path": "skills/api-design-validator/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "database-architecture-designer",
+    "category": "Software and GitHub",
+    "description": "Relational and data storage design",
+    "workflow": [
+      "Model entities and constraints",
+      "choose indexes from query patterns",
+      "test migrations and integrity"
+    ],
+    "deliverable": "Schema, ERD and migration plan",
+    "path": "skills/database-architecture-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "legacy-code-modernizer",
+    "category": "Software and GitHub",
+    "description": "Legacy software migration",
+    "workflow": [
+      "Inventory dependencies and behavior",
+      "identify compatibility risks",
+      "stage migration with rollback"
+    ],
+    "deliverable": "Migration plan and compatibility tests",
+    "path": "skills/legacy-code-modernizer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "application-security-auditor",
+    "category": "Software and GitHub",
+    "description": "Authorized defensive application review",
+    "workflow": [
+      "Inspect dependency risks, authentication and input handling",
+      "use safe local tests",
+      "prioritize remediation"
+    ],
+    "deliverable": "Risk register and verified fixes",
+    "path": "skills/application-security-auditor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "automated-data-scientist",
+    "category": "Data science",
+    "description": "End-to-end data analysis",
+    "workflow": [
+      "Profile data",
+      "define target and splits",
+      "compare baseline models",
+      "report uncertainty and limitations"
+    ],
+    "deliverable": "Notebook or scripts and analysis report",
+    "path": "skills/automated-data-scientist/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "data-quality-auditor",
+    "category": "Data science",
+    "description": "Dataset quality assessment",
+    "workflow": [
+      "Validate schema, missingness, duplicates, ranges and cross-field rules",
+      "quantify impact before cleaning"
+    ],
+    "deliverable": "Quality report and reproducible cleaning plan",
+    "path": "skills/data-quality-auditor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "xgboost-model-engineer",
+    "category": "Data science",
+    "description": "XGBoost modeling",
+    "workflow": [
+      "Choose objective and split strategy",
+      "tune on validation only",
+      "compare baseline and inspect feature leakage"
+    ],
+    "deliverable": "Training code and held-out evaluation",
+    "path": "skills/xgboost-model-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "time-series-forecasting",
+    "category": "Data science",
+    "description": "Temporal forecasting",
+    "workflow": [
+      "Inspect frequency, seasonality and missing periods",
+      "use rolling-origin validation",
+      "compare naive baseline"
+    ],
+    "deliverable": "Forecasts, intervals and backtest",
+    "path": "skills/time-series-forecasting/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "explainable-ai-analyst",
+    "category": "Data science",
+    "description": "Model explanation",
+    "workflow": [
+      "Choose explanation method for model and audience",
+      "test stability",
+      "distinguish association from causation"
+    ],
+    "deliverable": "Explanation plots and caveats",
+    "path": "skills/explainable-ai-analyst/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "statistical-analysis-expert",
+    "category": "Data science",
+    "description": "Statistical inference",
+    "workflow": [
+      "Define estimand and sampling unit",
+      "check assumptions",
+      "report effect sizes and intervals with multiplicity control"
+    ],
+    "deliverable": "Analysis code and statistical report",
+    "path": "skills/statistical-analysis-expert/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "interactive-dashboard-builder",
+    "category": "Data science",
+    "description": "Interactive data dashboard",
+    "workflow": [
+      "Identify audience and KPIs",
+      "validate aggregation and filters",
+      "handle missing data and accessibility"
+    ],
+    "deliverable": "Working dashboard and validation cases",
+    "path": "skills/interactive-dashboard-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "machine-learning-benchmark",
+    "category": "Data science",
+    "description": "Fair model comparison",
+    "workflow": [
+      "Freeze splits and preprocessing",
+      "equalize tuning budgets",
+      "report seeds, uncertainty and resource costs"
+    ],
+    "deliverable": "Benchmark scripts and comparison table",
+    "path": "skills/machine-learning-benchmark/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "data-leakage-detector",
+    "category": "Data science",
+    "description": "Data leakage audit",
+    "workflow": [
+      "Trace feature availability, preprocessing fit, group overlap and temporal ordering",
+      "test suspicious columns"
+    ],
+    "deliverable": "Leakage findings and corrected split pipeline",
+    "path": "skills/data-leakage-detector/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "causal-inference-assistant",
+    "category": "Data science",
+    "description": "Causal research design",
+    "workflow": [
+      "Define intervention and estimand",
+      "draw DAG",
+      "assess identification assumptions and sensitivity"
+    ],
+    "deliverable": "Causal analysis plan and assumption register",
+    "path": "skills/causal-inference-assistant/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "inventory-optimization-engineer",
+    "category": "Industrial engineering",
+    "description": "Inventory policy optimization",
+    "workflow": [
+      "Estimate demand and lead-time distributions",
+      "define service metric and costs",
+      "backtest reorder policies"
+    ],
+    "deliverable": "Inventory policy and sensitivity report",
+    "path": "skills/inventory-optimization-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "supply-chain-digital-twin",
+    "category": "Industrial engineering",
+    "description": "Supply chain simulation",
+    "workflow": [
+      "Model network, flows, capacities and disruptions",
+      "calibrate against observed data",
+      "test scenarios"
+    ],
+    "deliverable": "Simulation model and scenario comparison",
+    "path": "skills/supply-chain-digital-twin/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "operations-research-solver",
+    "category": "Industrial engineering",
+    "description": "Mathematical optimization",
+    "workflow": [
+      "Define variables, objective and constraints with units",
+      "verify feasibility and solver status",
+      "test small instances"
+    ],
+    "deliverable": "Model, solution and optimality limitations",
+    "path": "skills/operations-research-solver/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "mcdm-decision-engine",
+    "category": "Industrial engineering",
+    "description": "Multi-criteria decision analysis",
+    "workflow": [
+      "Define alternatives and criterion directions",
+      "normalize and weight transparently",
+      "compare rankings under sensitivity"
+    ],
+    "deliverable": "Editable calculations and ranking report",
+    "path": "skills/mcdm-decision-engine/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "lean-six-sigma-consultant",
+    "category": "Industrial engineering",
+    "description": "Process improvement analysis",
+    "workflow": [
+      "Define CTQs and baseline",
+      "validate measurement",
+      "investigate root causes",
+      "design control plan"
+    ],
+    "deliverable": "DMAIC report and measurable action plan",
+    "path": "skills/lean-six-sigma-consultant/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "production-scheduling-engineer",
+    "category": "Industrial engineering",
+    "description": "Production scheduling",
+    "workflow": [
+      "Model jobs, resources, precedence and setup times",
+      "compare dispatch rules or optimization",
+      "verify schedule feasibility"
+    ],
+    "deliverable": "Schedule, Gantt and KPI comparison",
+    "path": "skills/production-scheduling-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "predictive-maintenance-engineer",
+    "category": "Industrial engineering",
+    "description": "Maintenance prediction",
+    "workflow": [
+      "Define failure labels and prediction horizon",
+      "split by time or asset",
+      "evaluate false alarms and lead time"
+    ],
+    "deliverable": "Predictive model and maintenance policy",
+    "path": "skills/predictive-maintenance-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "discrete-event-simulation",
+    "category": "Industrial engineering",
+    "description": "Discrete-event process modeling",
+    "workflow": [
+      "Define entities, events, resources, queues and distributions",
+      "choose warmup and replications",
+      "validate traces"
+    ],
+    "deliverable": "Simulation code and confidence intervals",
+    "path": "skills/discrete-event-simulation/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "quality-control-analyst",
+    "category": "Industrial engineering",
+    "description": "Statistical process control",
+    "workflow": [
+      "Choose chart by data type and subgroup",
+      "assess stability before capability",
+      "verify measurement quality"
+    ],
+    "deliverable": "Control charts and capability report",
+    "path": "skills/quality-control-analyst/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "business-process-optimizer",
+    "category": "Industrial engineering",
+    "description": "Business process redesign",
+    "workflow": [
+      "Map current workflow and handoffs",
+      "measure bottlenecks",
+      "compare alternatives and implementation risks"
+    ],
+    "deliverable": "Process diagrams and improvement plan",
+    "path": "skills/business-process-optimizer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "startup-validation-engine",
+    "category": "Business and automation",
+    "description": "Startup assumption validation",
+    "workflow": [
+      "Identify customer and problem hypotheses",
+      "design low-cost tests",
+      "define evidence thresholds before testing"
+    ],
+    "deliverable": "Experiment backlog and evidence-based decisions",
+    "path": "skills/startup-validation-engine/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "market-intelligence-analyst",
+    "category": "Business and automation",
+    "description": "Market and competitor research",
+    "workflow": [
+      "Define market boundaries",
+      "verify dated sources",
+      "separate estimates from observed data",
+      "compare competitors"
+    ],
+    "deliverable": "Market brief and source register",
+    "path": "skills/market-intelligence-analyst/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "business-plan-builder",
+    "category": "Business and automation",
+    "description": "Business planning",
+    "workflow": [
+      "Define value proposition, channels, operations and assumptions",
+      "model scenarios and risks"
+    ],
+    "deliverable": "Business plan and financial assumptions",
+    "path": "skills/business-plan-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "product-manager-agent",
+    "category": "Business and automation",
+    "description": "Product requirements planning",
+    "workflow": [
+      "Translate user needs into outcomes",
+      "define scope, acceptance criteria and prioritization"
+    ],
+    "deliverable": "PRD and roadmap with success metrics",
+    "path": "skills/product-manager-agent/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "customer-research-synthesizer",
+    "category": "Business and automation",
+    "description": "Customer interview synthesis",
+    "workflow": [
+      "Anonymize transcripts",
+      "code themes",
+      "track contradictory evidence and sample limitations"
+    ],
+    "deliverable": "Theme matrix and opportunity report",
+    "path": "skills/customer-research-synthesizer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "seo-content-strategist",
+    "category": "Business and automation",
+    "description": "Search content planning",
+    "workflow": [
+      "Verify search intent and current data",
+      "map topic clusters",
+      "prioritize useful content over manipulation"
+    ],
+    "deliverable": "Editorial plan and measurement framework",
+    "path": "skills/seo-content-strategist/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "brand-identity-designer",
+    "category": "Business and automation",
+    "description": "Brand identity development",
+    "workflow": [
+      "Define audience, positioning and tone",
+      "check visual contrast and consistency",
+      "flag trademark uncertainty"
+    ],
+    "deliverable": "Brand guidelines and editable assets where supported",
+    "path": "skills/brand-identity-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "financial-modeling-assistant",
+    "category": "Business and automation",
+    "description": "Business financial modeling",
+    "workflow": [
+      "Separate inputs and formulas",
+      "model cash flows and scenarios",
+      "reconcile statements and avoid guaranteed returns"
+    ],
+    "deliverable": "Editable model and assumptions report",
+    "path": "skills/financial-modeling-assistant/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "ecommerce-growth-analyst",
+    "category": "Business and automation",
+    "description": "Commerce funnel analysis",
+    "workflow": [
+      "Validate tracking and cohort definitions",
+      "calculate funnel metrics",
+      "distinguish correlation from experiment results"
+    ],
+    "deliverable": "Funnel report and test backlog",
+    "path": "skills/ecommerce-growth-analyst/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "workflow-automation-architect",
+    "category": "Business and automation",
+    "description": "Operational workflow automation",
+    "workflow": [
+      "Map triggers and systems",
+      "define idempotency, retries, approvals and secrets handling",
+      "test failure paths"
+    ],
+    "deliverable": "Workflow configuration and runbook",
+    "path": "skills/workflow-automation-architect/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "academic-presentation-designer",
+    "category": "Design and content",
+    "description": "Editable academic presentations",
+    "workflow": [
+      "Build evidence-led narrative",
+      "use native slide elements",
+      "verify legibility, citations and speaker timing"
+    ],
+    "deliverable": "Editable PPTX and speaker notes",
+    "path": "skills/academic-presentation-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "persian-document-designer",
+    "category": "Design and content",
+    "description": "Persian business document design",
+    "workflow": [
+      "Apply RTL and script-specific typography",
+      "preserve content",
+      "inspect layout and print boundaries"
+    ],
+    "deliverable": "Editable DOCX and layout report",
+    "path": "skills/persian-document-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "professional-pdf-engineer",
+    "category": "Design and content",
+    "description": "PDF production and quality control",
+    "workflow": [
+      "Inspect text layers, page geometry and fonts",
+      "preserve source",
+      "check links, clipping and print quality"
+    ],
+    "deliverable": "PDF and validation report",
+    "path": "skills/professional-pdf-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "excel-dashboard-engineer",
+    "category": "Design and content",
+    "description": "Spreadsheet dashboards",
+    "workflow": [
+      "Define inputs and outputs",
+      "use auditable formulas and validation",
+      "check recalculation and charts"
+    ],
+    "deliverable": "Editable workbook and formula audit",
+    "path": "skills/excel-dashboard-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "ui-ux-design-reviewer",
+    "category": "Design and content",
+    "description": "Interface usability review",
+    "workflow": [
+      "Inspect actual screens and user flows",
+      "evaluate accessibility and error states",
+      "prioritize evidence-based findings"
+    ],
+    "deliverable": "Annotated review and testable improvements",
+    "path": "skills/ui-ux-design-reviewer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "design-system-generator",
+    "category": "Design and content",
+    "description": "Reusable interface design system",
+    "workflow": [
+      "Define tokens, components and states",
+      "verify contrast, responsive behavior and naming"
+    ],
+    "deliverable": "Token specification and component examples",
+    "path": "skills/design-system-generator/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "infographic-storyteller",
+    "category": "Design and content",
+    "description": "Evidence-based infographic design",
+    "workflow": [
+      "Identify narrative and data provenance",
+      "choose honest visual encodings",
+      "check readable labels"
+    ],
+    "deliverable": "Infographic and source data",
+    "path": "skills/infographic-storyteller/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "video-storyboard-designer",
+    "category": "Design and content",
+    "description": "Video preproduction",
+    "workflow": [
+      "Define audience and duration",
+      "specify shots, narration and transitions",
+      "verify rights and continuity"
+    ],
+    "deliverable": "Storyboard and shot list",
+    "path": "skills/video-storyboard-designer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "image-prompt-engineer",
+    "category": "Design and content",
+    "description": "Image generation instruction design",
+    "workflow": [
+      "Specify subject, composition and constraints",
+      "preserve required reference details",
+      "evaluate output against brief"
+    ],
+    "deliverable": "Prompt variants and acceptance criteria",
+    "path": "skills/image-prompt-engineer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "technical-documentation-writer",
+    "category": "Design and content",
+    "description": "Software documentation",
+    "workflow": [
+      "Inspect real interfaces",
+      "write install and usage examples",
+      "test commands and links"
+    ],
+    "deliverable": "README, guides and verification log",
+    "path": "skills/technical-documentation-writer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "personal-knowledge-manager",
+    "category": "Productivity and learning",
+    "description": "Personal knowledge organization",
+    "workflow": [
+      "Inventory authorized notes",
+      "design taxonomy and provenance",
+      "protect private content",
+      "test retrieval"
+    ],
+    "deliverable": "Knowledge index and maintenance workflow",
+    "path": "skills/personal-knowledge-manager/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "adaptive-learning-tutor",
+    "category": "Productivity and learning",
+    "description": "Adaptive tutoring",
+    "workflow": [
+      "Assess prior knowledge",
+      "teach with worked examples",
+      "use retrieval practice and adapt to errors"
+    ],
+    "deliverable": "Lesson plan and formative assessment",
+    "path": "skills/adaptive-learning-tutor/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "exam-preparation-engine",
+    "category": "Productivity and learning",
+    "description": "Exam study material creation",
+    "workflow": [
+      "Map syllabus to learning objectives",
+      "create balanced questions and verified solutions",
+      "identify misconceptions"
+    ],
+    "deliverable": "Study guide and practice exam",
+    "path": "skills/exam-preparation-engine/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "professional-resume-builder",
+    "category": "Productivity and learning",
+    "description": "Evidence-based resume editing",
+    "workflow": [
+      "Map actual experience to role requirements",
+      "quantify only verified achievements",
+      "preserve accessible layout"
+    ],
+    "deliverable": "Editable resume and tailored summary",
+    "path": "skills/professional-resume-builder/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "technical-interview-coach",
+    "category": "Productivity and learning",
+    "description": "Technical interview practice",
+    "workflow": [
+      "Select role-relevant problems",
+      "provide hints before solutions",
+      "evaluate reasoning and test cases"
+    ],
+    "deliverable": "Practice session and feedback rubric",
+    "path": "skills/technical-interview-coach/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "meeting-intelligence-assistant",
+    "category": "Productivity and learning",
+    "description": "Meeting synthesis",
+    "workflow": [
+      "Extract decisions, owners and deadlines from authorized transcript",
+      "flag ambiguity and avoid invented commitments"
+    ],
+    "deliverable": "Minutes and action register",
+    "path": "skills/meeting-intelligence-assistant/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "project-execution-manager",
+    "category": "Productivity and learning",
+    "description": "Project planning and tracking",
+    "workflow": [
+      "Define scope, dependencies, owners and risks",
+      "baseline schedule",
+      "report changes and blockers"
+    ],
+    "deliverable": "Project plan and status tracker",
+    "path": "skills/project-execution-manager/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "digital-workspace-organizer",
+    "category": "Productivity and learning",
+    "description": "Digital file organization",
+    "workflow": [
+      "Inventory files",
+      "propose non-destructive taxonomy",
+      "detect duplicates by evidence",
+      "require approval for deletion"
+    ],
+    "deliverable": "Organization plan and reversible mapping",
+    "path": "skills/digital-workspace-organizer/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "deep-research-assistant",
+    "category": "Productivity and learning",
+    "description": "Multi-stage evidence research",
+    "workflow": [
+      "Define questions",
+      "search diverse credible sources",
+      "reconcile disagreements",
+      "cite claim-level evidence"
+    ],
+    "deliverable": "Research report and evidence register",
+    "path": "skills/deep-research-assistant/SKILL.md",
+    "status": "draft"
+  },
+  {
+    "id": "universal-output-quality-auditor",
+    "category": "Productivity and learning",
+    "description": "Cross-artifact quality assurance",
+    "workflow": [
+      "Inspect actual deliverables against requirements",
+      "run relevant checks",
+      "record evidence and unresolved defects"
+    ],
+    "deliverable": "QA report and corrected artifacts when authorized",
+    "path": "skills/universal-output-quality-auditor/SKILL.md",
+    "status": "draft"
+  }
+]
